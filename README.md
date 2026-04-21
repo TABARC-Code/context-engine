@@ -1,6 +1,24 @@
 # context-engine
 A pure-Python context management layer for LLM systems — retrieval, re-ranking, memory decay, and token-budget enforcement in one pipeline.
 
+---
+
+## Fork Notice (TABARC-Code)
+
+This repository is a maintained fork of the original `context-engine`.
+
+TABARC-Code has:
+- **not** rewritten the system from scratch
+- added **DeweyGraph metadata integration**
+- improved **runtime reranking behaviour**
+- extended document structure with metadata support
+
+Original architecture and design remain the work of the original author.
+
+See `FORK-NOTES.md` for full details.
+
+---
+
 # context-engine
 
 > A pure-Python context management layer for LLM systems — retrieval, re-ranking, memory decay, and token-budget enforcement in one pipeline.
